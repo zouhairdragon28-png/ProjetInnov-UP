@@ -2,11 +2,11 @@
 node_modules/
 */node_modules/
 
-# Environment variables (IMPORTANT: never push this!)
+# Environment variables
 .env
 backend/.env
 
-# Uploads (fichiers uploadés par les utilisateurs)
+# Uploads
 backend/uploads/*
 !backend/uploads/.gitkeep
 
@@ -21,3 +21,20 @@ npm-debug.log*
 # OS files
 .DS_Store
 Thumbs.db
+
+# Token files (security!)
+*.txt
+
+# Extra directories not needed
+nginx/
+data/
+demo/
+.vscode/
+
+# Root package files (not needed)
+package.json
+package-lock.json
+
+# Scripts not needed
+setup_nginx.ps1
+Lancer_Avec_Nginx.bat
