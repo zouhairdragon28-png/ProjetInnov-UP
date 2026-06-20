@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 562" width="1000" height="562">
+  <defs>
+    <!-- Drop Shadow Filter -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+    
+    <!-- Arrow Markers -->
+    <marker id="arrow-grey" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#374151" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+
+    <!-- React Logo Pattern -->
+    <g id="react-logo">
+      <ellipse rx="24" ry="9" fill="none" stroke="#61dafb" stroke-width="2" />
+      <ellipse rx="24" ry="9" fill="none" stroke="#61dafb" stroke-width="2" transform="rotate(60)" />
+      <ellipse rx="24" ry="9" fill="none" stroke="#61dafb" stroke-width="2" transform="rotate(120)" />
+      <circle r="5" fill="#61dafb" />
+    </g>
+
+    <!-- Node.js Logo Pattern -->
+    <g id="nodejs-logo" transform="scale(0.8)">
+      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15.93c-2.8-.28-5-2.63-5-5.5 0-3.08 2.5-5.58 5.58-5.58 1.48 0 2.82.58 3.82 1.53l-1.38 1.38c-.62-.57-1.44-.91-2.34-.91-2.02 0-3.67 1.63-3.67 3.67 0 1.94 1.52 3.53 3.43 3.66v-2.16H11v-1.83h4.5v5.74H11v-1.84z" fill="#339933" />
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="562" fill="#f3f4f6" rx="15" />
+
+  <!-- Slide Title -->
+  <g transform="translate(50, 60)">
+    <line x1="0" y1="-10" x2="0" y2="40" stroke="#1f2937" stroke-width="4" />
+    <text x="20" y="12" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" letter-spacing="1">ARCHITECTURE GÉNÉRALE</text>
+    <text x="20" y="38" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#4b5563" letter-spacing="1">DU PROJET (MVC)</text>
+  </g>
+
+  <!-- Slide Number -->
+  <text x="940" y="520" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#9ca3af">18</text>
+
+  <!-- ==================== CLIENT (LEFT) ==================== -->
+  <g transform="translate(70, 230)" filter="url(#shadow)">
+    <!-- Computer Vector -->
+    <rect x="10" y="0" width="100" height="65" rx="6" fill="#1f2937" stroke="#374151" stroke-width="2" />
+    <rect x="15" y="5" width="90" height="45" rx="2" fill="#10b981" />
+    <!-- Mockup lines in screen -->
+    <line x1="25" y1="15" x2="65" y2="15" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+    <line x1="25" y1="25" x2="85" y2="25" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+    <line x1="25" y1="35" x2="55" y2="35" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+    <!-- Stand -->
+    <path d="M 52 65 L 68 65 L 64 85 L 56 85 Z" fill="#4b5563" />
+    <ellipse cx="60" cy="88" rx="24" ry="5" fill="#4b5563" />
+    <!-- Label -->
+    <text x="60" y="115" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">Client / Navigateur</text>
+  </g>
+
+  <!-- ==================== VUE (BOTTOM LEFT) ==================== -->
+  <g transform="translate(280, 390)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="75" fill="#1f4068" />
+    <!-- React Logo -->
+    <use href="#react-logo" x="0" y="-20" transform="scale(0.85)" />
+    <!-- Labels -->
+    <text x="0" y="25" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Vue</text>
+    <text x="0" y="48" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#61dafb" font-weight="bold" text-anchor="middle">React.js</text>
+  </g>
+
+  <!-- ==================== CONTROLEUR (TOP CENTER) ==================== -->
+  <g transform="translate(500, 210)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="80" fill="#162447" />
+    <!-- Node Logo Icon representation (Green Hexagon/Leaf outline style) -->
+    <path d="M-15,-40 L15,-40 L30,-15 L15,10 L-15,10 L-30,-15 Z" fill="none" stroke="#339933" stroke-width="3" />
+    <circle cx="0" cy="-15" r="8" fill="#339933" />
+    <!-- Labels -->
+    <text x="0" y="18" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Contrôleur</text>
+    <text x="0" y="42" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#339933" font-weight="bold" text-anchor="middle">Express.js (Node.js)</text>
+  </g>
+
+  <!-- ==================== MODELE (BOTTOM RIGHT) ==================== -->
+  <g transform="translate(720, 390)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="75" fill="#0f4c81" />
+    <!-- SQL Document Icon -->
+    <rect x="-20" y="-40" width="40" height="50" rx="3" fill="#ffffff" />
+    <line x1="-10" y1="-25" x2="10" y2="-25" stroke="#0f4c81" stroke-width="3" />
+    <line x1="-10" y1="-15" x2="10" y2="-15" stroke="#0f4c81" stroke-width="3" />
+    <line x1="-10" y1="-5" x2="5" y2="-5" stroke="#0f4c81" stroke-width="3" />
+    <!-- Labels -->
+    <text x="0" y="25" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Modèle</text>
+    <text x="0" y="48" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#93c5fd" font-weight="bold" text-anchor="middle">mysql2 (SQL)</text>
+  </g>
+
+  <!-- ==================== DATABASE (RIGHT) ==================== -->
+  <g transform="translate(890, 230)" filter="url(#shadow)">
+    <!-- Cylinder database icon -->
+    <path d="M -35 -20 L -35 25 A 35 12 0 0 0 35 25 L 35 -20 Z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2" />
+    <ellipse cx="0" cy="-20" rx="35" ry="12" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2" />
+    <ellipse cx="0" cy="-5" rx="35" ry="10" fill="none" stroke="#1d4ed8" stroke-dasharray="3" stroke-width="1.5" />
+    <ellipse cx="0" cy="10" rx="35" ry="10" fill="none" stroke="#1d4ed8" stroke-dasharray="3" stroke-width="1.5" />
+    <!-- LED Lights -->
+    <circle cx="-15" cy="-5" r="3" fill="#10b981" />
+    <circle cx="-15" cy="10" r="3" fill="#10b981" />
+    <!-- Labels -->
+    <text x="0" y="60" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Base de données</text>
+    <text x="0" y="80" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">MySQL</text>
+  </g>
+
+  <!-- ==================== ARROWS & FLOWS ==================== -->
+  
+  <!-- 1. Client -> Contrôleur: Requête HTTP -->
+  <path d="M 160 215 Q 280 120 410 185" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow-grey)" />
+  <text x="270" y="145" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle">Requête HTTP (API)</text>
+
+  <!-- 2. Vue -> Contrôleur: Evènement -->
+  <path d="M 335 330 L 430 260" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow-grey)" />
+  <text x="395" y="285" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle" transform="rotate(-36, 395, 285)">Événement</text>
+
+  <!-- 3. Contrôleur -> Vue: Données JSON (Blue/Dash) -->
+  <path d="M 445 275 L 355 345" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="4" marker-end="url(#arrow-blue)" />
+  <text x="385" y="325" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb" text-anchor="middle" transform="rotate(-36, 385, 325)">Données JSON</text>
+
+  <!-- 4. Vue -> Client: Rendu / Réponse (Blue/Dash) -->
+  <path d="M 245 440 Q 120 440 125 340" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="4" marker-end="url(#arrow-blue)" />
+  <text x="135" y="420" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="left">Réponse / Rendu</text>
+
+  <!-- 5. Contrôleur -> Modèle: Demande de données -->
+  <path d="M 570 260 L 665 330" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow-grey)" />
+  <text x="605" y="285" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#374151" text-anchor="middle" transform="rotate(36, 605, 285)">Demande de données</text>
+
+  <!-- 6. Modèle -> Contrôleur: Données brutes (Blue/Dash) -->
+  <path d="M 650 345 L 555 275" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="4" marker-end="url(#arrow-blue)" />
+  <text x="615" y="325" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb" text-anchor="middle" transform="rotate(36, 615, 325)">Données brutes</text>
+
+  <!-- 7. Modèle -> Database: Requête SQL -->
+  <path d="M 785 340 L 850 290" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow-grey)" />
+  <text x="825" y="305" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#374151" text-anchor="middle" transform="rotate(-38, 825, 305)">Requête SQL</text>
+
+  <!-- 8. Database -> Modèle: Résultats SQL (Blue/Dash) -->
+  <path d="M 840 305 L 775 355" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="4" marker-end="url(#arrow-blue)" />
+  <text x="800" y="345" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563eb" text-anchor="middle" transform="rotate(-38, 800, 345)">Résultats SQL</text>
+
+</svg>

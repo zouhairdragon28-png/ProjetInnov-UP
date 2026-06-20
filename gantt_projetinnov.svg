@@ -1,0 +1,324 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500" font-family="'Segoe UI', Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="1100" height="500" fill="#ffffff" />
+
+  <!-- Title -->
+  <text x="550" y="38" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e293b">Figure 1.2 : Diagramme de Gantt – Planification temporelle du projet (14 semaines)</text>
+
+  <!-- ===== DIMENSIONS ===== -->
+  <!-- Left panel width: 230px, starts at x=10 -->
+  <!-- Grid starts at x=240, each week = 58px, 14 weeks = 812px -->
+  <!-- Row height: 42px, header row at y=55, data rows start at y=97 -->
+
+  <!-- ===== HEADER ROW ===== -->
+  <!-- Phase column header -->
+  <rect x="10" y="55" width="150" height="38" fill="#1e3a5f" rx="0"/>
+  <text x="85" y="79" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Phase</text>
+
+  <!-- Tâches column header -->
+  <rect x="160" y="55" width="185" height="38" fill="#1e3a5f" rx="0"/>
+  <text x="252" y="79" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Tâches principales</text>
+
+  <!-- Week headers -->
+  <!-- Each week cell = 58px wide, starting at x=345 -->
+  <rect x="345" y="55" width="812" height="38" fill="#1e3a5f" rx="0"/>
+
+  <!-- Week numbers -->
+  <!-- S1=345, S2=403, S3=461, S4=519, S5=577, S6=635, S7=693, S8=751, S9=809, S10=867, S11=925, S12=983, S13=1041, S14=1099(end) -->
+  <!-- Each cell width = 58 -->
+  <line x1="345" y1="55" x2="345" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="374" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S1</text>
+  <line x1="403" y1="55" x2="403" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="432" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S2</text>
+  <line x1="461" y1="55" x2="461" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="490" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S3</text>
+  <line x1="519" y1="55" x2="519" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="548" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S4</text>
+  <line x1="577" y1="55" x2="577" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="606" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S5</text>
+  <line x1="635" y1="55" x2="635" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="664" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S6</text>
+  <line x1="693" y1="55" x2="693" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="722" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S7</text>
+  <line x1="751" y1="55" x2="751" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="780" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S8</text>
+  <line x1="809" y1="55" x2="809" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="838" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S9</text>
+  <line x1="867" y1="55" x2="867" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="896" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S10</text>
+  <line x1="925" y1="55" x2="925" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="954" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S11</text>
+  <line x1="983" y1="55" x2="983" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="1012" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S12</text>
+  <line x1="1041" y1="55" x2="1041" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+  <text x="1070" y="79" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">S13</text>
+  <line x1="1099" y1="55" x2="1099" y2="93" stroke="#3b82f6" stroke-width="0.5"/>
+
+  <!-- last label S14 -->
+  <!-- We need one more cell. Let me recalculate: 14 weeks x 58px = 812px. Start at 345, end at 345+812=1157. But SVG is 1100 wide. Let me use 54px per week: 14x54=756, start at 340, end at 340+756=1096 ✓ -->
+
+  <!-- ===== REDRAWN WITH 54px per week, starting at x=344 ===== -->
+  <!-- Actually let me redo everything cleanly. Width per week = (1100-344-4)/14 = 752/14 = 53.7 ≈ 54px -->
+  <!-- x_week(n) = 344 + (n-1)*54 -->
+  <!-- S1=344, S2=398, S3=452, S4=506, S5=560, S6=614, S7=668, S8=722, S9=776, S10=830, S11=884, S12=938, S13=992, S14=1046, end=1100 -->
+
+  <!-- ============================================================ -->
+  <!-- FULL REDRAW - clean approach -->
+  <!-- ============================================================ -->
+
+  <!-- White overlay to reset previous drawings -->
+  <rect x="0" y="50" width="1100" height="450" fill="#ffffff"/>
+
+  <!-- ===== CONSTANTS (comments only) =====
+    Left labels: x=10..343  (Phase col: 10..159, Task col: 160..343)
+    Grid: x=344..1096 (14 cols x 54px = 756px, end=1100)
+    Row height = 48px
+    Header row: y=52..99 (height=47)
+    Row 1 (Initialisation):  y=100..147
+    Row 2 (Analyse):         y=148..195
+    Row 3 (Conception):      y=196..243
+    Row 4 (Développement):   y=244..291
+    Row 5 (Tests):           y=292..339
+    Row 6 (Finalisation):    y=340..387
+    Footer:                  y=390..
+  -->
+
+  <!-- ===== OUTER BORDER ===== -->
+  <rect x="10" y="52" width="1086" height="385" fill="none" stroke="#1e3a5f" stroke-width="2"/>
+
+  <!-- ===== HEADER ===== -->
+  <rect x="10" y="52" width="149" height="47" fill="#1e3a5f"/>
+  <text x="84" y="80" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Phase</text>
+
+  <rect x="159" y="52" width="185" height="47" fill="#1e3a5f"/>
+  <text x="251" y="73" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">Tâches</text>
+  <text x="251" y="89" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">principales</text>
+
+  <!-- Week header cells -->
+  <!-- S1: 344..397 -->
+  <rect x="344" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="371" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S1</text>
+
+  <rect x="398" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="425" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S2</text>
+
+  <rect x="452" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="479" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S3</text>
+
+  <rect x="506" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="533" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S4</text>
+
+  <rect x="560" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="587" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S5</text>
+
+  <rect x="614" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="641" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S6</text>
+
+  <rect x="668" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="695" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S7</text>
+
+  <rect x="722" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="749" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S8</text>
+
+  <rect x="776" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="803" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S9</text>
+
+  <rect x="830" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="857" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S10</text>
+
+  <rect x="884" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="911" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S11</text>
+
+  <rect x="938" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="965" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S12</text>
+
+  <rect x="992" y="52" width="54" height="47" fill="#1e3a5f"/>
+  <text x="1019" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S13</text>
+
+  <rect x="1046" y="52" width="50" height="47" fill="#1e3a5f"/>
+  <text x="1071" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">S14</text>
+
+  <!-- ===== ROW 1: Initialisation (S1-S2) ===== -->
+  <rect x="10" y="99" width="149" height="48" fill="#dbeafe"/>
+  <text x="84" y="118" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Initialisation</text>
+  <text x="84" y="133" text-anchor="middle" font-size="10" fill="#374151">Phase 1</text>
+
+  <rect x="159" y="99" width="185" height="48" fill="#f8fafc"/>
+  <text x="251" y="118" text-anchor="middle" font-size="10" fill="#374151">Étude de l'existant et</text>
+  <text x="251" y="132" text-anchor="middle" font-size="10" fill="#374151">définition du contexte</text>
+
+  <!-- Grid cells row 1 -->
+  <rect x="344" y="99" width="756" height="48" fill="#f1f5f9"/>
+  <!-- Alternating lighter cells -->
+  <rect x="452" y="99" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="560" y="99" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="668" y="99" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="776" y="99" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="884" y="99" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="992" y="99" width="54" height="48" fill="#e2e8f0"/>
+
+  <!-- Gantt bar: S1-S2 = x=348 to x=452, width=104 -->
+  <rect x="350" y="111" width="100" height="24" rx="5" fill="#2563eb"/>
+  <text x="400" y="127" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">S1 – S2</text>
+
+  <!-- ===== ROW 2: Analyse (S3-S4) ===== -->
+  <rect x="10" y="147" width="149" height="48" fill="#dcfce7"/>
+  <text x="84" y="166" text-anchor="middle" font-size="12" font-weight="bold" fill="#14532d">Analyse</text>
+  <text x="84" y="181" text-anchor="middle" font-size="10" fill="#374151">Phase 2</text>
+
+  <rect x="159" y="147" width="185" height="48" fill="#f8fafc"/>
+  <text x="251" y="163" text-anchor="middle" font-size="10" fill="#374151">Spécification des besoins</text>
+  <text x="251" y="177" text-anchor="middle" font-size="10" fill="#374151">et modélisation UML</text>
+
+  <!-- Grid row 2 -->
+  <rect x="344" y="147" width="756" height="48" fill="#f1f5f9"/>
+  <rect x="452" y="147" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="560" y="147" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="668" y="147" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="776" y="147" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="884" y="147" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="992" y="147" width="54" height="48" fill="#e2e8f0"/>
+
+  <!-- Gantt bar: S3-S4 = x=452 to x=560, width=108 -->
+  <rect x="456" y="159" width="100" height="24" rx="5" fill="#16a34a"/>
+  <text x="506" y="175" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">S3 – S4</text>
+
+  <!-- ===== ROW 3: Conception (S5-S6) ===== -->
+  <rect x="10" y="195" width="149" height="48" fill="#fef9c3"/>
+  <text x="84" y="214" text-anchor="middle" font-size="12" font-weight="bold" fill="#713f12">Conception</text>
+  <text x="84" y="229" text-anchor="middle" font-size="10" fill="#374151">Phase 3</text>
+
+  <rect x="159" y="195" width="185" height="48" fill="#f8fafc"/>
+  <text x="251" y="211" text-anchor="middle" font-size="10" fill="#374151">Architecture technique</text>
+  <text x="251" y="225" text-anchor="middle" font-size="10" fill="#374151">et conception BD</text>
+
+  <!-- Grid row 3 -->
+  <rect x="344" y="195" width="756" height="48" fill="#f1f5f9"/>
+  <rect x="452" y="195" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="560" y="195" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="668" y="195" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="776" y="195" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="884" y="195" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="992" y="195" width="54" height="48" fill="#e2e8f0"/>
+
+  <!-- Gantt bar: S5-S6 = x=560 to x=668, width=108 -->
+  <rect x="564" y="207" width="100" height="24" rx="5" fill="#ca8a04"/>
+  <text x="614" y="223" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">S5 – S6</text>
+
+  <!-- ===== ROW 4: Développement (S7-S12) ===== -->
+  <rect x="10" y="243" width="149" height="48" fill="#fce7f3"/>
+  <text x="84" y="260" text-anchor="middle" font-size="12" font-weight="bold" fill="#831843">Développement</text>
+  <text x="84" y="277" text-anchor="middle" font-size="10" fill="#374151">Phase 4</text>
+
+  <rect x="159" y="243" width="185" height="48" fill="#f8fafc"/>
+  <text x="251" y="259" text-anchor="middle" font-size="10" fill="#374151">Codage du Backend</text>
+  <text x="251" y="273" text-anchor="middle" font-size="10" fill="#374151">et Frontend</text>
+
+  <!-- Grid row 4 -->
+  <rect x="344" y="243" width="756" height="48" fill="#f1f5f9"/>
+  <rect x="452" y="243" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="560" y="243" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="668" y="243" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="776" y="243" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="884" y="243" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="992" y="243" width="54" height="48" fill="#e2e8f0"/>
+
+  <!-- Gantt bar: S7-S12 = x=668 to x=992, width=324 -->
+  <rect x="672" y="255" width="318" height="24" rx="5" fill="#db2777"/>
+  <text x="831" y="271" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">S7 – S12</text>
+
+  <!-- ===== ROW 5: Tests et Recette (S13) ===== -->
+  <rect x="10" y="291" width="149" height="48" fill="#ede9fe"/>
+  <text x="84" y="308" text-anchor="middle" font-size="12" font-weight="bold" fill="#4c1d95">Tests &amp;</text>
+  <text x="84" y="323" text-anchor="middle" font-size="12" font-weight="bold" fill="#4c1d95">Recette</text>
+
+  <rect x="159" y="291" width="185" height="48" fill="#f8fafc"/>
+  <text x="251" y="307" text-anchor="middle" font-size="10" fill="#374151">Tests unitaires et</text>
+  <text x="251" y="321" text-anchor="middle" font-size="10" fill="#374151">intégration finale</text>
+
+  <!-- Grid row 5 -->
+  <rect x="344" y="291" width="756" height="48" fill="#f1f5f9"/>
+  <rect x="452" y="291" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="560" y="291" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="668" y="291" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="776" y="291" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="884" y="291" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="992" y="291" width="54" height="48" fill="#e2e8f0"/>
+
+  <!-- Gantt bar: S13 = x=992 to x=1046, width=54 -->
+  <rect x="996" y="303" width="46" height="24" rx="5" fill="#7c3aed"/>
+  <text x="1019" y="319" text-anchor="middle" font-size="9" font-weight="bold" fill="#ffffff">S13</text>
+
+  <!-- ===== ROW 6: Finalisation (S14) ===== -->
+  <rect x="10" y="339" width="149" height="48" fill="#ffedd5"/>
+  <text x="84" y="358" text-anchor="middle" font-size="12" font-weight="bold" fill="#7c2d12">Finalisation</text>
+  <text x="84" y="373" text-anchor="middle" font-size="10" fill="#374151">Phase 6</text>
+
+  <rect x="159" y="339" width="185" height="48" fill="#f8fafc"/>
+  <text x="251" y="355" text-anchor="middle" font-size="10" fill="#374151">Rédaction du rapport et</text>
+  <text x="251" y="369" text-anchor="middle" font-size="10" fill="#374151">préparation soutenance</text>
+
+  <!-- Grid row 6 -->
+  <rect x="344" y="339" width="756" height="48" fill="#f1f5f9"/>
+  <rect x="452" y="339" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="560" y="339" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="668" y="339" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="776" y="339" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="884" y="339" width="54" height="48" fill="#e2e8f0"/>
+  <rect x="992" y="339" width="54" height="48" fill="#e2e8f0"/>
+
+  <!-- Gantt bar: S14 = x=1046 to x=1096, width=50 -->
+  <rect x="1050" y="351" width="42" height="24" rx="5" fill="#ea580c"/>
+  <text x="1071" y="367" text-anchor="middle" font-size="9" font-weight="bold" fill="#ffffff">S14</text>
+
+  <!-- ===== VERTICAL GRID LINES ===== -->
+  <line x1="159" y1="52" x2="159" y2="437" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="344" y1="52" x2="344" y2="437" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="398" y1="99" x2="398" y2="437" stroke="#cbd5e1" stroke-width="0.8"/>
+  <line x1="452" y1="99" x2="452" y2="437" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="506" y1="99" x2="506" y2="437" stroke="#cbd5e1" stroke-width="0.8"/>
+  <line x1="560" y1="99" x2="560" y2="437" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="614" y1="99" x2="614" y2="437" stroke="#cbd5e1" stroke-width="0.8"/>
+  <line x1="668" y1="99" x2="668" y2="437" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="722" y1="99" x2="722" y2="437" stroke="#cbd5e1" stroke-width="0.8"/>
+  <line x1="776" y1="99" x2="776" y2="437" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="830" y1="99" x2="830" y2="437" stroke="#cbd5e1" stroke-width="0.8"/>
+  <line x1="884" y1="99" x2="884" y2="437" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="938" y1="99" x2="938" y2="437" stroke="#cbd5e1" stroke-width="0.8"/>
+  <line x1="992" y1="99" x2="992" y2="437" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="1046" y1="99" x2="1046" y2="437" stroke="#cbd5e1" stroke-width="0.8"/>
+
+  <!-- ===== HORIZONTAL GRID LINES ===== -->
+  <line x1="10" y1="147" x2="1096" y2="147" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="10" y1="195" x2="1096" y2="195" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="10" y1="243" x2="1096" y2="243" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="10" y1="291" x2="1096" y2="291" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="10" y1="339" x2="1096" y2="339" stroke="#94a3b8" stroke-width="0.8"/>
+  <line x1="10" y1="387" x2="1096" y2="387" stroke="#94a3b8" stroke-width="0.8"/>
+
+  <!-- ===== LEGEND ===== -->
+  <text x="10" y="418" font-size="11" font-weight="bold" fill="#1e3a5f">Légende :</text>
+
+  <rect x="80" y="406" width="20" height="12" rx="3" fill="#2563eb"/>
+  <text x="104" y="417" font-size="10" fill="#374151">Initialisation</text>
+
+  <rect x="185" y="406" width="20" height="12" rx="3" fill="#16a34a"/>
+  <text x="209" y="417" font-size="10" fill="#374151">Analyse</text>
+
+  <rect x="275" y="406" width="20" height="12" rx="3" fill="#ca8a04"/>
+  <text x="299" y="417" font-size="10" fill="#374151">Conception</text>
+
+  <rect x="385" y="406" width="20" height="12" rx="3" fill="#db2777"/>
+  <text x="409" y="417" font-size="10" fill="#374151">Développement</text>
+
+  <rect x="510" y="406" width="20" height="12" rx="3" fill="#7c3aed"/>
+  <text x="534" y="417" font-size="10" fill="#374151">Tests &amp; Recette</text>
+
+  <rect x="635" y="406" width="20" height="12" rx="3" fill="#ea580c"/>
+  <text x="659" y="417" font-size="10" fill="#374151">Finalisation</text>
+
+  <!-- Année universitaire note -->
+  <text x="550" y="455" text-anchor="middle" font-size="11" fill="#64748b">Année universitaire 2025–2026 | ProjetInnov'UP – FST Settat</text>
+
+</svg>
